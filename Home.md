@@ -1,0 +1,13 @@
+## What is Gosuslugi.Medicine 
+Gosuslugi.Medicine provides a single system connecting hospitals, doctors and patients, storing the entire history of diseases, vaccinations, as well as visits to any state medical institutions. With the expansion of the system, pharmacies and private clinics will be joined to the system as well. 
+
+**Patients:**
+* access to the results of medical examinations
+* history of visits
+* electronic appointment with a doctor
+
+**Doctors:**
+* transition from paper document flow to electronic
+* access to data from other clinics
+* prompt provision of information to emergency workers 
+## Versions
