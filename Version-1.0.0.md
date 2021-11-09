@@ -1,4 +1,4 @@
-## New features in v1.0.1
+## New features in v1.0.0
 ### Prototype
 * We introduce the prototype app that connects doctors and patients and grants them access to the medical history of the patient
 ### Current features
