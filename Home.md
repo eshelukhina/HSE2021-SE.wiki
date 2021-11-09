@@ -11,3 +11,5 @@ Gosuslugi.Medicine provides a single system connecting hospitals, doctors and pa
 * access to data from other clinics
 * prompt provision of information to emergency workers 
 ## Versions
+[Version 1.0.0](https://github.com/eshelukhina/HSE2021-SE/wiki/Version-1.0.0)
+[Version 1.0.1](https://github.com/eshelukhina/HSE2021-SE/wiki/Version-1.0.1)
